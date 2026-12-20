@@ -91,6 +91,12 @@ Beyond deep-space transit, the Dual-Stage Water Shield architecture integrates d
 - **Self-Healing Mobility & Infrastructure Coatings:** The viscoelastic Shear-Thickening Fluid (STF) and pressure-activated cross-linking sealants can be adapted for terrestrial hyper-speed transit hulls, subsea habitats, and emergency medical containment units to prevent catastrophic structural leaks.
 
 ---
+## 🔗 6. End-to-End Cislunar Network (Companion Systems)
+
+Operating strictly in deep-space orbit without atmospheric entry, **Dual-Stage Water Shield** forms the cislunar bridge connecting two companion open-source surface infrastructures:
+
+- **Earth Launch & Return — [Project MagShot](https://github.com/masakertsa/project-magshot):** Delivers crew and cargo from Earth to LEO via a 360° magnetic vacuum launch rail with liquid-immersion G-protection, and recovers returning Helium-3 capsules in a bubble-aerated freshwater basin.
+- **Lunar Capture & ISRU Supply — [Project Lunar-Cradle](https://github.com/masakertsa/project-lunar-cradle):** Links with the transfer vessel in lunar orbit via a propellantless Dual Skyhook, supplying Helium-3, Deuterium, and asteroid-derived water harvested by autonomous lunar drones and far-side micro-reactors.
 
 ## 📄 License
 
